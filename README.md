@@ -19,7 +19,7 @@
 |[EACL-27](https://2027.eacl.org/)              | <sub>2026-08-03</sub> | <sub>2026-10-11</sub> | <sub>2026-11-12</sub> | 2027-03-09 | Athens, Europe |
 |[NAACL-27](https://2027.naacl.org/)            | <sub>2026-10-12</sub> | 2026-12-23 | 2027-02-10 | 2027-06-01 | San Francisco, US |
 |[COLING-27](https://2027.coling-iccl.org/)     | <sub>2026-10-12</sub> | 2026-12-23 | 2027-02-10 | 2027-05-09 | Macau, China |
-|[ACL-27](https://2027.aclweb.org/)             | 2027-01-04 | 2027-03 (e) | 2027-04 (e) | 2027-08-17 | Kyoto, Japan |
+|[ACL-27](https://2027.aclweb.org/)             | 2027-01-04 | 2027-03-15 | 2027-05-07 | 2027-08-17 | Kyoto, Japan |
 |[EMNLP-27]()                                   | 2027-05 (e) | 2027-08 (e) | 2027-08 (e) | 2027-11 (e) | TBA |
 
 
@@ -44,7 +44,7 @@
 |[ICML-26](https://icml.cc/Conferences/2026)             | <sub>2026-01-23</sub> | <sub>2026-03-24</sub> | <sub>2026-04-30</sub> | <sub>2026-07-07</sub> | <sub>South Korea</sub> |
 |[NeurIPS-26](https://neurips.cc/Conferences/2026)       | <sub>2026-05-04</sub> | <sub>2026-07-22</sub> | <sub>2026-09-24</sub> | <sub>2026-12-08</sub> | <sub>Sydney, Australia</sub> |
 |[ICLR-27](https://iclr.cc/Conferences/2027)             | <sub>2026-09-18</sub> | <sub>2026-11-05</sub> | <sub>2026-12-16</sub> | 2027-04-26 | California, US |
-|[ICML-27]()                                             | 2027-01 (e) | 2027-03 (e) | 2027-05 (e) | 2027-07 (e) | South America (TBA) |
+|[ICML-27](https://icml.cc/Conferences/2027/Dates)       | 2027-01-14 | 2027-03 (e) | 2027-05-03 | 2027-07 (e) | Brazil |
 |[NeurIPS-27]()                                          | 2027-05 (e) | 2027-07 (e) | 2027-09 (e) | 2027-12 (e) | Europe (TBA) |
 
 ## CV Confs
